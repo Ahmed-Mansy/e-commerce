@@ -22,7 +22,7 @@ import { WishListComponent } from './features/wish-list/wish-list.component';
 export const routes: Routes = [
     { path: '', redirectTo: 'home', pathMatch: 'full' },
     {
-        path: '', component: AuthLayoutComponent, canActivate: [isLoggedGuard], children: [
+        path: '', component: AuthLayoutComponent, children: [
             { path: 'login', component: LoginComponent, title: 'Login Page' },
             { path: 'register', component: RegisterComponent, title: 'Register Page' },
             { path: 'forgot', component: ForgotPaswordComponent, title: 'Forgot Password Page' },
@@ -30,7 +30,7 @@ export const routes: Routes = [
     },
     {
         path: '', component: BlankLayoutComponent,
-        canActivate: [authGuard],
+        
         children: [
             { path: 'home', component: HomeComponent, title: 'Home Page' },
             { path: 'products', component: ProductsComponent, title: 'Products Page' },
